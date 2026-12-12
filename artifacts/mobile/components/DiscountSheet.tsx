@@ -290,6 +290,11 @@ export function DiscountSheet({
       <ScrollView
         style={[styles.list, keyboardHeight > 0 && styles.listWithKeyboard]}
         keyboardShouldPersistTaps="handled"
+        // This list sits inside BottomSheet's own ScrollView. Android only lets an
+        // inner vertical ScrollView scroll when it opts in; without this the outer
+        // one takes the swipe and the list is stuck at its first few items.
+        // iOS scrolls nested lists natively, which is why it worked on iPhone.
+        nestedScrollEnabled
       >
         {lines.map((line) => {
           const linePercent = rates.get(line.id);
