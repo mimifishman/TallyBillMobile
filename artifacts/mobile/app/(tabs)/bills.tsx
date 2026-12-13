@@ -584,7 +584,7 @@ const styles = StyleSheet.create({
   },
   deleteActionText: {
     color: "#fff",
-    fontSize: 12, // TODO: one-off
+    fontSize: FONT_SIZE.footnote,
     fontFamily: "Inter_600SemiBold",
   },
   toast: {
@@ -613,7 +613,7 @@ const styles = StyleSheet.create({
   },
   skeletonWrap: { paddingTop: SPACING.sm, gap: SPACING.md },
   empty: { alignItems: "center", paddingTop: 40, paddingHorizontal: SPACING.xxxl, gap: SPACING.lg },
-  emptyTitle: { fontSize: 18, fontFamily: "Inter_600SemiBold", marginTop: SPACING.sm, textAlign: "center", lineHeight: 26 }, // TODO: one-off
+  emptyTitle: { fontSize: FONT_SIZE.titleLarge, fontFamily: "Inter_600SemiBold", marginTop: SPACING.sm, textAlign: "center", lineHeight: 26 }, // TODO: one-off
   fabWrapper: {
     position: "absolute",
     alignSelf: "center",

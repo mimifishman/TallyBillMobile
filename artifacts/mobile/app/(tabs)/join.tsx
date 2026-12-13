@@ -141,7 +141,7 @@ const styles = StyleSheet.create({
     gap: SPACING.lg,
   },
   wordmark: {
-    fontSize: 28, // TODO: one-off
+    fontSize: FONT_SIZE.displayLarge,
     fontFamily: "Inter_700Bold",
   },
   title: {
@@ -160,7 +160,7 @@ const styles = StyleSheet.create({
     borderRadius: RADIUS.sm,
     borderWidth: 1,
     borderBottomWidth: 3,
-    fontSize: 24, // TODO: one-off
+    fontSize: FONT_SIZE.headingLarge,
     fontFamily: "Inter_700Bold",
     textAlign: "center",
   },
@@ -172,7 +172,7 @@ const styles = StyleSheet.create({
     width: "100%",
   },
   joinBtnText: {
-    fontSize: 18, // TODO: one-off
+    fontSize: FONT_SIZE.titleLarge,
     fontFamily: "Inter_700Bold",
   },
   subline: {

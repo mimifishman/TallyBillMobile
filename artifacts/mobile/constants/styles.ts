@@ -20,11 +20,22 @@ export const RADIUS = {
 };
 
 export const FONT_SIZE = {
+  micro: 11,
+  footnote: 12,
   caption: 13,
+  bodySmall: 14,
   body: 15,
+  bodyLarge: 16,
   title: 17,
+  titleLarge: 18,
+  headingSmall: 20,
   heading: 22,
+  headingLarge: 24,
+  display: 26,
+  displayLarge: 28,
   wordmark: 34,
+  shareCode: 36,
+  amountHero: 40,
 };
 
 export const FONT_WEIGHT = {

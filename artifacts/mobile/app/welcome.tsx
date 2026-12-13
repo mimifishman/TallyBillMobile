@@ -201,5 +201,5 @@ const styles = StyleSheet.create({
     paddingVertical: SPACING.lg,
     alignItems: "center",
   },
-  primaryBtnText: { color: "#fff", fontSize: 16, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  primaryBtnText: { color: "#fff", fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_600SemiBold" },
 });

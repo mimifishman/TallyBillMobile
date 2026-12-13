@@ -251,7 +251,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     paddingVertical: SPACING.sm,
   },
-  newBtnText: { color: "#fff", fontSize: 14, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  newBtnText: { color: "#fff", fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold" },
   errorWrap: { width: "100%", padding: 0 },
   emptyContainer: {
     flex: 1,
@@ -267,9 +267,9 @@ const styles = StyleSheet.create({
     padding: SPACING.xxxl,
     gap: SPACING.md,
   },
-  emptyTitle: { fontSize: 18, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  emptyTitle: { fontSize: FONT_SIZE.titleLarge, fontFamily: "Inter_600SemiBold" },
   emptySubtitle: {
-    fontSize: 14, // TODO: one-off
+    fontSize: FONT_SIZE.bodySmall,
     fontFamily: "Inter_400Regular",
     textAlign: "center",
     lineHeight: 20,
@@ -283,7 +283,7 @@ const styles = StyleSheet.create({
     paddingVertical: 11,
     marginTop: SPACING.sm,
   },
-  emptyCreateBtnText: { color: "#fff", fontSize: 14, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  emptyCreateBtnText: { color: "#fff", fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold" },
   list: { paddingHorizontal: SPACING.xl, paddingVertical: SPACING.lg, gap: 10 },
   circleCard: {
     flexDirection: "row",
@@ -301,7 +301,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   circleInfo: { flex: 1, gap: 2 },
-  circleName: { fontSize: 16, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  circleName: { fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_600SemiBold" },
   circleMemberCount: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_400Regular" },
   overlay: {
     flex: 1,

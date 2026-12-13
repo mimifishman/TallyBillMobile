@@ -172,17 +172,17 @@ const styles = StyleSheet.create({
   headerTitle: { fontSize: FONT_SIZE.title, fontFamily: "Inter_600SemiBold" },
   content: { flex: 1, paddingHorizontal: SPACING.xl, paddingTop: SPACING.xl, gap: SPACING.xxl },
   section: { gap: 10 },
-  sectionTitle: { fontSize: 11, fontFamily: "Inter_600SemiBold", letterSpacing: 0.8, paddingHorizontal: SPACING.xs }, // TODO: one-off
+  sectionTitle: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_600SemiBold", letterSpacing: 0.8, paddingHorizontal: SPACING.xs }, // TODO: one-off
   codeCard: { borderRadius: RADIUS.md, borderWidth: 1, padding: SPACING.xl, alignItems: "center", gap: SPACING.sm },
-  codeLabel: { fontSize: 12, fontFamily: "Inter_500Medium" }, // TODO: one-off
-  code: { fontSize: 36, fontFamily: "Inter_700Bold", letterSpacing: 6 }, // TODO: one-off
+  codeLabel: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_500Medium" },
+  code: { fontSize: FONT_SIZE.shareCode, fontFamily: "Inter_700Bold", letterSpacing: 6 }, // TODO: one-off
   codeSub: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_400Regular", textAlign: "center", lineHeight: 18 },
   copyBtn: { flexDirection: "row", alignItems: "center", gap: SPACING.sm, borderRadius: RADIUS.sm, paddingHorizontal: SPACING.xl, paddingVertical: 10, marginTop: SPACING.xs },
-  copyBtnText: { fontSize: 14, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  copyBtnText: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold" },
   linkCard: { borderRadius: RADIUS.md, borderWidth: 1, padding: SPACING.lg, gap: 6, marginTop: SPACING.md },
-  linkLabel: { fontSize: 11, fontFamily: "Inter_600SemiBold", letterSpacing: 0.6 }, // TODO: one-off
+  linkLabel: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_600SemiBold", letterSpacing: 0.6 }, // TODO: one-off
   linkUrl: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_500Medium" },
-  linkSub: { fontSize: 12, fontFamily: "Inter_400Regular", lineHeight: 16, marginTop: 2 }, // TODO: one-off
+  linkSub: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular", lineHeight: 16, marginTop: 2 }, // TODO: one-off
   linkBtnRow: { flexDirection: "row", gap: 10, marginTop: 10 },
   linkBtn: {
     flex: 1,
@@ -193,7 +193,7 @@ const styles = StyleSheet.create({
     borderRadius: RADIUS.sm,
     paddingVertical: 11,
   },
-  linkBtnText: { fontSize: 14, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  linkBtnText: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold" },
   tipRow: {
     flexDirection: "row",
     alignItems: "center",

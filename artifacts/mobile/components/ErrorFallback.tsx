@@ -189,13 +189,13 @@ const styles = StyleSheet.create({
     maxWidth: 600,
   },
   title: {
-    fontSize: 28, // TODO: one-off
+    fontSize: FONT_SIZE.displayLarge,
     fontWeight: "700",
     textAlign: "center",
     lineHeight: 40,
   },
   message: {
-    fontSize: 16, // TODO: one-off
+    fontSize: FONT_SIZE.bodyLarge,
     textAlign: "center",
     lineHeight: 24,
   },
@@ -227,7 +227,7 @@ const styles = StyleSheet.create({
   buttonText: {
     fontWeight: "600",
     textAlign: "center",
-    fontSize: 16, // TODO: one-off
+    fontSize: FONT_SIZE.bodyLarge,
   },
   modalOverlay: {
     flex: 1,
@@ -250,7 +250,7 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
   },
   modalTitle: {
-    fontSize: 20, // TODO: one-off
+    fontSize: FONT_SIZE.headingSmall,
     fontWeight: "600",
   },
   closeButton: {
@@ -272,7 +272,7 @@ const styles = StyleSheet.create({
     padding: SPACING.lg,
   },
   errorText: {
-    fontSize: 12, // TODO: one-off
+    fontSize: FONT_SIZE.footnote,
     lineHeight: 18,
     width: "100%",
   },

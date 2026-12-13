@@ -436,8 +436,8 @@ const styles = StyleSheet.create({
     shadowRadius: 16,
     elevation: 6,
   },
-  grandLabel: { color: "rgba(255,255,255,0.9)", fontSize: 14, fontFamily: "Inter_500Medium" }, // TODO: one-off
-  grandAmount: { color: "#fff", fontSize: 40, fontFamily: "Inter_700Bold", letterSpacing: -1 }, // TODO: one-off
+  grandLabel: { color: "rgba(255,255,255,0.9)", fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_500Medium" },
+  grandAmount: { color: "#fff", fontSize: FONT_SIZE.amountHero, fontFamily: "Inter_700Bold", letterSpacing: -1 }, // TODO: one-off
   grandSubline: { color: "rgba(255,255,255,0.92)", fontSize: FONT_SIZE.caption, fontFamily: "Inter_400Regular", marginBottom: 2 },
   grandBreakdown: { flexDirection: "row", flexWrap: "wrap", justifyContent: "center", gap: SPACING.sm, marginTop: 6 },
   grandSub: { color: "rgba(255,255,255,0.9)", fontSize: FONT_SIZE.caption, fontFamily: "Inter_500Medium" },
@@ -451,25 +451,25 @@ const styles = StyleSheet.create({
     borderRadius: RADIUS.lg,
   },
   checkCircle: { width: 28, height: 28, borderRadius: 14, alignItems: "center", justifyContent: "center" }, // TODO: one-off (circular: half of 28px)
-  settledText: { fontSize: 16, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  settledText: { fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_700Bold" },
   sectionRow: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: SPACING.xs },
-  sectionTitle: { fontSize: 11, fontFamily: "Inter_600SemiBold", letterSpacing: 1.2 }, // TODO: one-off
+  sectionTitle: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_600SemiBold", letterSpacing: 1.2 }, // TODO: one-off
   expandAllBtn: { flexDirection: "row", alignItems: "center", gap: 5, borderWidth: 1, borderRadius: RADIUS.full, paddingHorizontal: SPACING.md, paddingVertical: 6 },
-  expandAllText: { fontSize: 12, fontFamily: "Inter_500Medium" }, // TODO: one-off
+  expandAllText: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_500Medium" },
   emptyContainer: { alignItems: "center", paddingVertical: SPACING.xxxl },
-  emptyText: { fontSize: 14, fontFamily: "Inter_400Regular", textAlign: "center", lineHeight: 20 }, // TODO: one-off
+  emptyText: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", textAlign: "center", lineHeight: 20 }, // TODO: one-off
   personCard: { borderRadius: RADIUS.xl, borderWidth: 1, overflow: "hidden" },
   personHeader: { flexDirection: "row", alignItems: "center", padding: SPACING.lg, gap: 14 },
   expandBtn: { width: 30, height: 30, borderRadius: 15, alignItems: "center", justifyContent: "center" }, // TODO: one-off (circular: half of 30px)
   personInfo: { flex: 1 },
   personName: { fontSize: FONT_SIZE.body, fontFamily: "Inter_600SemiBold" },
-  personTotal: { fontSize: 20, fontFamily: "Inter_700Bold", marginTop: 1 }, // TODO: one-off
+  personTotal: { fontSize: FONT_SIZE.headingSmall, fontFamily: "Inter_700Bold", marginTop: 1 }, // TODO: one-off
   itemsList: { borderTopWidth: 1, paddingHorizontal: SPACING.lg, paddingVertical: SPACING.md, gap: 10 },
   itemRow: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: SPACING.md },
   itemLeft: { flex: 1, gap: 2 },
-  itemName: { fontSize: 14, fontFamily: "Inter_500Medium" }, // TODO: one-off
+  itemName: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_500Medium" },
   itemSubtitle: { fontSize: 12, fontFamily: "Inter_400Regular", lineHeight: 18 },
-  itemShare: { fontSize: 14, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  itemShare: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold" },
   breakdown: { borderTopWidth: 1, paddingHorizontal: SPACING.lg, paddingVertical: SPACING.md, gap: SPACING.sm },
   breakdownRow: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
   breakdownLabel: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_400Regular" },
@@ -477,14 +477,14 @@ const styles = StyleSheet.create({
   tipRow: { flexDirection: "row", alignItems: "center", gap: 6 },
   editTipBtn: { padding: SPACING.xs },
   warningBanner: { flexDirection: "row", alignItems: "center", gap: 10, paddingVertical: SPACING.md, paddingHorizontal: SPACING.lg, borderRadius: RADIUS.lg },
-  warningText: { fontSize: 14, fontFamily: "Inter_600SemiBold", flex: 1 }, // TODO: one-off
+  warningText: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold", flex: 1 },
   unsplitCard: { borderRadius: RADIUS.xl, borderWidth: 1, paddingHorizontal: SPACING.lg, paddingVertical: 14, gap: 10 },
-  unsplitHeader: { fontSize: 11, fontFamily: "Inter_600SemiBold", letterSpacing: 1.2, marginBottom: 2 }, // TODO: one-off
+  unsplitHeader: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_600SemiBold", letterSpacing: 1.2, marginBottom: 2 }, // TODO: one-off
   tipSheetContent: { gap: SPACING.lg },
-  tipSheetSub: { fontSize: 14, fontFamily: "Inter_400Regular", lineHeight: 20 }, // TODO: one-off
-  tipInput: { borderWidth: 1.5, borderRadius: RADIUS.md, paddingHorizontal: SPACING.lg, paddingVertical: 14, fontSize: 20, fontFamily: "Inter_700Bold", textAlign: "center" }, // TODO: one-off
+  tipSheetSub: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", lineHeight: 20 }, // TODO: one-off
+  tipInput: { borderWidth: 1.5, borderRadius: RADIUS.md, paddingHorizontal: SPACING.lg, paddingVertical: 14, fontSize: FONT_SIZE.headingSmall, fontFamily: "Inter_700Bold", textAlign: "center" }, // TODO: one-off
   tipSaveBtn: { borderRadius: RADIUS.full, paddingVertical: 15, alignItems: "center" },
-  tipSaveBtnText: { color: "#fff", fontSize: 16, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  tipSaveBtnText: { color: "#fff", fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_700Bold" },
   tipCancelBtn: { alignItems: "center", paddingVertical: SPACING.sm },
   tipCancelBtnText: { fontSize: FONT_SIZE.body, fontFamily: "Inter_500Medium" },
 });

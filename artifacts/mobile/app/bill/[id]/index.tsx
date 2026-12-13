@@ -1560,14 +1560,14 @@ const styles = StyleSheet.create({
   menuRow: { flexDirection: "row", alignItems: "center", gap: SPACING.md, paddingVertical: 14, paddingHorizontal: SPACING.xs },
   menuRowText: { fontSize: FONT_SIZE.body, fontFamily: "Inter_500Medium" },
   headerTitleWrap: { flex: 1 },
-  headerTitle: { fontSize: 16, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
-  headerSub: { fontSize: 12, fontFamily: "Inter_400Regular" }, // TODO: one-off
+  headerTitle: { fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_600SemiBold" },
+  headerSub: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular" },
   totalsBtn: { borderRadius: RADIUS.full, paddingHorizontal: SPACING.lg, paddingVertical: SPACING.sm },
   totalsBtnText: { color: "#fff", fontSize: FONT_SIZE.caption, fontFamily: "Inter_700Bold" },
   content: { paddingHorizontal: SPACING.xl, paddingTop: SPACING.lg, gap: SPACING.xxl },
   section: { gap: SPACING.md },
   sectionHeader: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
-  sectionTitle: { fontSize: 11, fontFamily: "Inter_600SemiBold", letterSpacing: 1.0 }, // TODO: one-off
+  sectionTitle: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_600SemiBold", letterSpacing: 1.0 }, // TODO: one-off
   addBtn: { flexDirection: "row", alignItems: "center", gap: 4, borderRadius: RADIUS.full, paddingHorizontal: 12, paddingVertical: 7 },
   addBtnText: { fontSize: 13, fontFamily: "Inter_600SemiBold" },
   itemActions: { flexDirection: "row", gap: 8 },
@@ -1598,11 +1598,11 @@ const styles = StyleSheet.create({
     gap: SPACING.sm,
   },
   summaryRow: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
-  summaryLabel: { fontSize: 14, fontFamily: "Inter_400Regular" }, // TODO: one-off
-  summaryValue: { fontSize: 14, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  summaryLabel: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular" },
+  summaryValue: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold" },
   summaryDivider: { height: 1, marginVertical: SPACING.xs },
   summaryTotalLabel: { fontFamily: "Inter_700Bold", fontSize: FONT_SIZE.body },
-  summaryTotalValue: { fontSize: 18, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  summaryTotalValue: { fontSize: FONT_SIZE.titleLarge, fontFamily: "Inter_700Bold" },
   sheetContent: { gap: 14 },
   sheetInput: {
     borderWidth: 1.5,
@@ -1613,9 +1613,9 @@ const styles = StyleSheet.create({
     fontFamily: "Inter_400Regular",
   },
   sheetFieldGroup: { gap: 6 },
-  sheetFieldLabel: { fontSize: 11, fontFamily: "Inter_600SemiBold", letterSpacing: 1.0 }, // TODO: one-off
+  sheetFieldLabel: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_600SemiBold", letterSpacing: 1.0 }, // TODO: one-off
   sheetPrimaryBtn: { borderRadius: RADIUS.full, paddingVertical: SPACING.lg, alignItems: "center" },
-  sheetPrimaryBtnText: { color: "#fff", fontSize: 16, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  sheetPrimaryBtnText: { color: "#fff", fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_700Bold" },
   sheetCancelBtn: { alignItems: "center", paddingVertical: SPACING.sm },
   sheetCancelBtnText: { fontSize: FONT_SIZE.body, fontFamily: "Inter_500Medium" },
   addPersonLinkBtn: { flexDirection: "row", alignItems: "center", gap: 6, paddingVertical: 4 },
@@ -1626,7 +1626,7 @@ const styles = StyleSheet.create({
   editableRow: { paddingVertical: SPACING.sm, minHeight: 44 },
   taxTipSubtotal: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
   taxTipTotal: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
-  splitHint: { fontSize: 14, fontFamily: "Inter_400Regular", lineHeight: 20 }, // TODO: one-off
+  splitHint: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", lineHeight: 20 }, // TODO: one-off
   scanBanner: {
     position: "absolute",
     left: SPACING.lg,
@@ -1642,7 +1642,7 @@ const styles = StyleSheet.create({
     shadowRadius: 8,
     elevation: 6,
   },
-  scanBannerText: { flex: 1, color: "#fff", fontSize: 14, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  scanBannerText: { flex: 1, color: "#fff", fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold" },
   receiptThumb: { flexDirection: "row", alignItems: "center", borderRadius: RADIUS.lg, borderWidth: 1, overflow: "hidden", gap: SPACING.md },
   receiptThumbImage: { width: 72, height: 72 },
   receiptThumbLabel: { flex: 1, flexDirection: "row", alignItems: "center", gap: 6 },
@@ -1654,5 +1654,5 @@ const styles = StyleSheet.create({
   circlePickerIcon: { width: 40, height: 40, borderRadius: RADIUS.lg, alignItems: "center", justifyContent: "center" },
   circlePickerInfo: { flex: 1, gap: 2 },
   circlePickerName: { fontSize: FONT_SIZE.body, fontFamily: "Inter_600SemiBold" },
-  circlePickerCount: { fontSize: 12, fontFamily: "Inter_400Regular" }, // TODO: one-off
+  circlePickerCount: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular" },
 });

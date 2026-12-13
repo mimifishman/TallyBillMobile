@@ -2,7 +2,7 @@ import { Link, Stack } from "expo-router";
 import { StyleSheet, Text, View } from "react-native";
 
 import { useColors } from "@/hooks/useColors";
-import { SPACING } from "@/constants/styles";
+import { FONT_SIZE, SPACING } from "@/constants/styles";
 
 export default function NotFoundScreen() {
   const colors = useColors();
@@ -33,7 +33,7 @@ const styles = StyleSheet.create({
     padding: SPACING.xl,
   },
   title: {
-    fontSize: 20, // TODO: one-off
+    fontSize: FONT_SIZE.headingSmall,
     fontWeight: "bold",
   },
   link: {
@@ -41,6 +41,6 @@ const styles = StyleSheet.create({
     paddingVertical: 15,
   },
   linkText: {
-    fontSize: 14, // TODO: one-off
+    fontSize: FONT_SIZE.bodySmall,
   },
 });

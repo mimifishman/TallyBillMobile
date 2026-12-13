@@ -70,6 +70,6 @@ export default function DeepLinkBillScreen() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, alignItems: "center", justifyContent: "center", padding: SPACING.xxl },
-  title: { fontSize: 20, fontFamily: "Inter_600SemiBold", marginBottom: SPACING.sm }, // TODO: one-off
-  sub: { fontSize: 14, fontFamily: "Inter_400Regular", textAlign: "center" }, // TODO: one-off
+  title: { fontSize: FONT_SIZE.headingSmall, fontFamily: "Inter_600SemiBold", marginBottom: SPACING.sm },
+  sub: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", textAlign: "center" },
 });

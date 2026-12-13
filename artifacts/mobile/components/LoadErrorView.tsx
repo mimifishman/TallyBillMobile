@@ -11,7 +11,7 @@ import {
 } from "react-native";
 
 import { useColors } from "@/hooks/useColors";
-import { RADIUS, SPACING } from "@/constants/styles";
+import { FONT_SIZE, RADIUS, SPACING } from "@/constants/styles";
 
 export type LoadErrorViewProps = {
   /** Headline. Say what failed to load, not that the list is empty. */
@@ -82,12 +82,12 @@ const styles = StyleSheet.create({
     gap: SPACING.md,
   },
   title: {
-    fontSize: 18, // TODO: one-off
+    fontSize: FONT_SIZE.titleLarge,
     fontFamily: "Inter_600SemiBold",
     textAlign: "center",
   },
   message: {
-    fontSize: 14, // TODO: one-off
+    fontSize: FONT_SIZE.bodySmall,
     fontFamily: "Inter_400Regular",
     textAlign: "center",
     lineHeight: 20,
@@ -104,5 +104,5 @@ const styles = StyleSheet.create({
     minWidth: 140,
     minHeight: 42,
   },
-  retryText: { fontSize: 14, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  retryText: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold" },
 });

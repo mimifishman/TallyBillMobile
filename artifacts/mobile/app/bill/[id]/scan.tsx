@@ -1032,10 +1032,10 @@ const styles = StyleSheet.create({
 
   pickContainer: { flex: 1, alignItems: "center", justifyContent: "center", paddingHorizontal: SPACING.xxxl, gap: SPACING.lg },
   iconBox: { width: 100, height: 100, borderRadius: RADIUS.lg, alignItems: "center", justifyContent: "center", marginBottom: SPACING.sm },
-  pickTitle: { fontSize: 20, fontFamily: "Inter_700Bold" }, // TODO: one-off
-  pickSub: { fontSize: 14, fontFamily: "Inter_400Regular", textAlign: "center", lineHeight: 20 }, // TODO: one-off
+  pickTitle: { fontSize: FONT_SIZE.headingSmall, fontFamily: "Inter_700Bold" },
+  pickSub: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", textAlign: "center", lineHeight: 20 }, // TODO: one-off
   pickBtn: { flexDirection: "row", alignItems: "center", gap: 10, borderRadius: RADIUS.md, paddingVertical: SPACING.lg, paddingHorizontal: SPACING.xxxl, width: "100%", justifyContent: "center" },
-  pickBtnText: { color: "#fff", fontSize: 16, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  pickBtnText: { color: "#fff", fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_600SemiBold" },
   pickBtnGhost: { flexDirection: "row", alignItems: "center", gap: 10, borderRadius: RADIUS.md, borderWidth: 1.5, paddingVertical: 14, paddingHorizontal: SPACING.xxxl, width: "100%", justifyContent: "center" },
   pickBtnGhostText: { fontSize: FONT_SIZE.body, fontFamily: "Inter_500Medium" },
   reviewList: { paddingHorizontal: SPACING.xl, paddingTop: SPACING.lg, gap: SPACING.sm },
@@ -1051,15 +1051,15 @@ const styles = StyleSheet.create({
     paddingHorizontal: SPACING.md,
     paddingVertical: 5,
   },
-  toggleOriginalsText: { fontSize: 12, fontFamily: "Inter_500Medium" }, // TODO: one-off
+  toggleOriginalsText: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_500Medium" },
   reviewItem: { flexDirection: "row", alignItems: "center", borderRadius: RADIUS.sm, borderWidth: 1.5, paddingVertical: 10, paddingHorizontal: SPACING.md, gap: SPACING.sm },
   checkboxHitArea: { padding: SPACING.xs },
   checkbox: { width: 22, height: 22, borderRadius: RADIUS.sm, borderWidth: 2, alignItems: "center", justifyContent: "center" },
   reviewItemBody: { flex: 1, flexDirection: "row", alignItems: "center", gap: SPACING.sm, minHeight: 36 },
-  quantityBadge: { fontSize: 12, fontFamily: "Inter_600SemiBold", minWidth: 22 }, // TODO: one-off
+  quantityBadge: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_600SemiBold", minWidth: 22 }, // TODO: one-off
   reviewItemPrices: { alignItems: "flex-end" },
   reviewItemWas: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_400Regular", textDecorationLine: "line-through" },
-  reviewItemOff: { fontSize: 11, fontFamily: "Inter_500Medium" }, // TODO: one-off
+  reviewItemOff: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_500Medium" },
   discountRow: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingVertical: SPACING.sm },
   discountValue: { flexDirection: "row", alignItems: "center", gap: SPACING.xs },
   discountHint: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_400Regular", marginTop: -SPACING.xs, marginBottom: SPACING.sm },
@@ -1067,9 +1067,9 @@ const styles = StyleSheet.create({
   receiptGapIcon: { marginTop: 1 }, // TODO: one-off
   receiptGapText: { flex: 1, fontSize: FONT_SIZE.caption, fontFamily: "Inter_600SemiBold", lineHeight: 18 }, // TODO: one-off
   reviewItemNameCol: { flex: 1, gap: 2 },
-  reviewItemName: { fontSize: 14, fontFamily: "Inter_500Medium" }, // TODO: one-off
+  reviewItemName: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_500Medium" },
   editIconBtn: { width: 28, height: 28, borderRadius: RADIUS.sm, alignItems: "center", justifyContent: "center" },
-  reviewItemTotal: { fontSize: 14, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  reviewItemTotal: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_700Bold" },
   addItemRow: {
     flexDirection: "row",
     alignItems: "center",
@@ -1081,7 +1081,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     marginTop: SPACING.xs,
   },
-  addItemText: { fontSize: 14, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  addItemText: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold" },
   reviewFooter: { gap: SPACING.md },
   taxTipCard: { borderWidth: 1, borderRadius: RADIUS.md, padding: SPACING.md, gap: SPACING.md },
   taxTipSubtotalRow: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },

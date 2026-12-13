@@ -759,7 +759,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
   },
-  sectionTitle: { fontSize: 11, fontFamily: "Inter_600SemiBold", letterSpacing: 0.8 }, // TODO: one-off
+  sectionTitle: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_600SemiBold", letterSpacing: 0.8 }, // TODO: one-off
   addBtn: {
     flexDirection: "row",
     alignItems: "center",
@@ -803,7 +803,7 @@ const styles = StyleSheet.create({
   memberInfo: { flex: 1, gap: 1 },
   memberNameRow: { flexDirection: "row", alignItems: "center" },
   memberName: { fontSize: FONT_SIZE.body, fontFamily: "Inter_500Medium" },
-  memberLinked: { fontSize: 12, fontFamily: "Inter_400Regular" }, // TODO: one-off
+  memberLinked: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular" },
   removeMemberBtn: { padding: SPACING.xs },
   overlay: {
     flex: 1,

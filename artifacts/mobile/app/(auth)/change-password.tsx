@@ -216,14 +216,14 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  title: { fontSize: 20, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  title: { fontSize: FONT_SIZE.headingSmall, fontFamily: "Inter_700Bold" },
   card: {
     borderRadius: RADIUS.md,
     borderWidth: 1,
     padding: SPACING.xl,
   },
   fieldLabel: {
-    fontSize: 12, // TODO: one-off
+    fontSize: FONT_SIZE.footnote,
     fontFamily: "Inter_600SemiBold",
     letterSpacing: 0.5,
     marginBottom: SPACING.sm,
@@ -264,7 +264,7 @@ const styles = StyleSheet.create({
   },
   primaryBtnText: {
     color: "#fff",
-    fontSize: 16, // TODO: one-off
+    fontSize: FONT_SIZE.bodyLarge,
     fontFamily: "Inter_600SemiBold",
   },
   successContainer: {
@@ -282,7 +282,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     marginBottom: SPACING.sm,
   },
-  successTitle: { fontSize: 24, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  successTitle: { fontSize: FONT_SIZE.headingLarge, fontFamily: "Inter_700Bold" },
   successSub: {
     fontSize: FONT_SIZE.body,
     fontFamily: "Inter_400Regular",

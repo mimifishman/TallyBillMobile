@@ -469,30 +469,30 @@ const styles = StyleSheet.create({
   mainRow: { flexDirection: "row", alignItems: "center", gap: SPACING.sm },
   nameRow: { flexDirection: "row", alignItems: "center", gap: 6, flexWrap: "wrap" },
   qtyBadge: { borderRadius: 6, paddingHorizontal: 5, paddingVertical: 2 }, // TODO: one-off
-  qtyBadgeText: { fontSize: 11, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  qtyBadgeText: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_600SemiBold" },
   desc: { flex: 1, gap: 2 },
-  itemName: { fontSize: 14, fontFamily: "Inter_500Medium", lineHeight: 20, flexShrink: 1 }, // TODO: one-off
+  itemName: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_500Medium", lineHeight: 20, flexShrink: 1 }, // TODO: one-off
   originalDescription: { paddingLeft: 28, marginTop: 1 },
   editOriginal: { marginTop: 4, paddingHorizontal: 2 },
   itemTotal: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_400Regular" },
-  unitPrice: { fontSize: 12, fontFamily: "Inter_400Regular" }, // TODO: one-off
-  wasPrice: { fontSize: 12, fontFamily: "Inter_400Regular", textDecorationLine: "line-through" }, // TODO: one-off
-  discountLabel: { fontSize: 11, fontFamily: "Inter_500Medium", marginTop: 1 }, // TODO: one-off
+  unitPrice: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular" },
+  wasPrice: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular", textDecorationLine: "line-through" },
+  discountLabel: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_500Medium", marginTop: 1 }, // TODO: one-off
   splitBtn: { flexDirection: "row", alignItems: "center", gap: SPACING.xs, borderWidth: 1, borderRadius: RADIUS.sm, paddingHorizontal: SPACING.sm, paddingVertical: 5 },
-  splitBtnText: { fontSize: 12, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  splitBtnText: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_600SemiBold" },
   iconBtn: { padding: 6 },
   peopleRow: { flexDirection: "row", flexWrap: "wrap", gap: SPACING.sm, paddingLeft: 2 },
   editBlock: { gap: SPACING.sm },
   editRow: { flexDirection: "row", alignItems: "center", gap: SPACING.sm },
   editCharged: { flex: 1, fontSize: FONT_SIZE.caption, fontFamily: "Inter_600SemiBold", textAlign: "right" },
-  editInput: { flex: 1, borderWidth: 1, borderRadius: RADIUS.sm, paddingHorizontal: 10, paddingVertical: 6, fontSize: 14, fontFamily: "Inter_400Regular" }, // TODO: one-off
+  editInput: { flex: 1, borderWidth: 1, borderRadius: RADIUS.sm, paddingHorizontal: 10, paddingVertical: 6, fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular" }, // TODO: one-off
   editQtyWrap: { flexDirection: "row", alignItems: "center", gap: SPACING.xs },
-  editQtyLabel: { fontSize: 12, fontFamily: "Inter_500Medium" }, // TODO: one-off
-  editInputQty: { width: 48, borderWidth: 1, borderRadius: RADIUS.sm, paddingHorizontal: SPACING.sm, paddingVertical: 6, fontSize: 14, fontFamily: "Inter_400Regular", textAlign: "center" }, // TODO: one-off
-  editInputSmall: { flex: 1, borderWidth: 1, borderRadius: RADIUS.sm, paddingHorizontal: SPACING.sm, paddingVertical: 6, fontSize: 14, fontFamily: "Inter_400Regular", textAlign: "right" }, // TODO: one-off
+  editQtyLabel: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_500Medium" },
+  editInputQty: { width: 48, borderWidth: 1, borderRadius: RADIUS.sm, paddingHorizontal: SPACING.sm, paddingVertical: 6, fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", textAlign: "center" }, // TODO: one-off
+  editInputSmall: { flex: 1, borderWidth: 1, borderRadius: RADIUS.sm, paddingHorizontal: SPACING.sm, paddingVertical: 6, fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", textAlign: "right" }, // TODO: one-off
   saveBtn: { paddingHorizontal: SPACING.md, paddingVertical: 7, borderRadius: RADIUS.sm },
   saveBtnText: { color: "#fff", fontSize: FONT_SIZE.caption, fontFamily: "Inter_600SemiBold" },
   bulkBtn: { paddingHorizontal: SPACING.sm, paddingVertical: SPACING.xs, borderRadius: RADIUS.full, borderWidth: 1, borderStyle: "dashed", justifyContent: "center" },
-  unassignedText: { fontSize: 12, fontFamily: "Inter_400Regular", fontStyle: "italic" }, // TODO: one-off
-  bulkBtnText: { fontSize: 11, fontFamily: "Inter_500Medium" }, // TODO: one-off
+  unassignedText: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular", fontStyle: "italic" },
+  bulkBtnText: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_500Medium" },
 });
