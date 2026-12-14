@@ -139,7 +139,7 @@ const styles = StyleSheet.create({
     gap: 4,
   },
   name: {
-    fontSize: 11, // TODO: one-off
+    fontSize: FONT_SIZE.micro,
     fontFamily: "Inter_500Medium",
     maxWidth: 52,
     textAlign: "center",

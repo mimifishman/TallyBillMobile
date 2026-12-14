@@ -438,7 +438,7 @@ const styles = StyleSheet.create({
   item: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingVertical: SPACING.md, borderBottomWidth: StyleSheet.hairlineWidth },
   itemMain: { flexDirection: "row", alignItems: "center", flex: 1, gap: SPACING.md },
   check: { width: 22, height: 22, borderRadius: RADIUS.sm, borderWidth: 2, alignItems: "center", justifyContent: "center" },
-  checkMark: { color: "#fff", fontSize: 14, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  checkMark: { color: "#fff", fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold" },
   itemNameCol: { flex: 1, minWidth: 0, gap: 1 },
   itemNameText: { fontSize: FONT_SIZE.body, fontFamily: "Inter_400Regular" },
   itemRight: { flexDirection: "row", alignItems: "center", gap: SPACING.sm },

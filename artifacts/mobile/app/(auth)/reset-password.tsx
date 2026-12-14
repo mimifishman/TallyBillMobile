@@ -238,11 +238,11 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  title: { fontSize: 20, fontFamily: "Inter_700Bold" }, // TODO: one-off
-  sub: { fontSize: 14, fontFamily: "Inter_400Regular", lineHeight: 21 }, // TODO: one-off
+  title: { fontSize: FONT_SIZE.headingSmall, fontFamily: "Inter_700Bold" },
+  sub: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", lineHeight: 21 }, // TODO: one-off
   card: { borderRadius: RADIUS.md, borderWidth: 1, padding: SPACING.xl },
   fieldLabel: {
-    fontSize: 12, // TODO: one-off
+    fontSize: FONT_SIZE.footnote,
     fontFamily: "Inter_600SemiBold",
     letterSpacing: 0.5,
     marginBottom: SPACING.sm,
@@ -269,9 +269,9 @@ const styles = StyleSheet.create({
   },
   errorText: { flex: 1, fontSize: FONT_SIZE.caption, fontFamily: "Inter_400Regular" },
   primaryBtn: { borderRadius: RADIUS.md, paddingVertical: SPACING.lg, alignItems: "center" },
-  primaryBtnText: { color: "#fff", fontSize: 16, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  primaryBtnText: { color: "#fff", fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_600SemiBold" },
   linkBtn: { alignItems: "center", paddingVertical: SPACING.xs },
-  linkText: { fontSize: 14, fontFamily: "Inter_400Regular" }, // TODO: one-off
+  linkText: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular" },
   successContainer: {
     flex: 1,
     alignItems: "center",
@@ -287,7 +287,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     marginBottom: SPACING.sm,
   },
-  successTitle: { fontSize: 24, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  successTitle: { fontSize: FONT_SIZE.headingLarge, fontFamily: "Inter_700Bold" },
   successSub: {
     fontSize: FONT_SIZE.body,
     fontFamily: "Inter_400Regular",

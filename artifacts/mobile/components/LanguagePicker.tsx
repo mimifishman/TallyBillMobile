@@ -173,7 +173,7 @@ const styles = StyleSheet.create({
   },
   cancelBtn: { padding: SPACING.xs, minWidth: 64 },
   cancelText: { fontSize: FONT_SIZE.body, fontFamily: "Inter_400Regular" },
-  title: { flex: 1, textAlign: "center", fontSize: 16, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  title: { flex: 1, textAlign: "center", fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_600SemiBold" },
   doneBtn: { padding: SPACING.xs, minWidth: 64, alignItems: "flex-end" },
   doneText: { fontSize: FONT_SIZE.body, fontFamily: "Inter_600SemiBold" },
   searchWrap: {
@@ -187,7 +187,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: SPACING.md,
     paddingVertical: 9,
   },
-  searchInput: { flex: 1, fontSize: 14, fontFamily: "Inter_400Regular", padding: 0 }, // TODO: one-off
+  searchInput: { flex: 1, fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", padding: 0 },
   list: { paddingHorizontal: SPACING.lg },
   row: {
     flexDirection: "row",
@@ -197,5 +197,5 @@ const styles = StyleSheet.create({
     gap: SPACING.sm,
   },
   rowText: { flex: 1, fontSize: FONT_SIZE.body, fontFamily: "Inter_400Regular" },
-  empty: { textAlign: "center", marginTop: 40, fontSize: 14, fontFamily: "Inter_400Regular" }, // TODO: one-off
+  empty: { textAlign: "center", marginTop: 40, fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular" }, // TODO: one-off
 });

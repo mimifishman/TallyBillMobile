@@ -237,7 +237,7 @@ const styles = StyleSheet.create({
     fontFamily: "Inter_400Regular",
   },
   triggerPlaceholder: {
-    fontSize: 14, // TODO: one-off
+    fontSize: FONT_SIZE.bodySmall,
     fontFamily: "Inter_400Regular",
   },
   chevron: {
@@ -255,7 +255,7 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
   },
   sheetTitle: {
-    fontSize: 18, // TODO: one-off
+    fontSize: FONT_SIZE.titleLarge,
     fontFamily: "Inter_600SemiBold",
   },
   closeBtn: {
@@ -308,7 +308,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   symbolText: {
-    fontSize: 14, // TODO: one-off
+    fontSize: FONT_SIZE.bodySmall,
     fontFamily: "Inter_700Bold",
   },
   currencyInfo: {
@@ -319,7 +319,7 @@ const styles = StyleSheet.create({
     fontFamily: "Inter_600SemiBold",
   },
   currencyName: {
-    fontSize: 12, // TODO: one-off
+    fontSize: FONT_SIZE.footnote,
     fontFamily: "Inter_400Regular",
     marginTop: 1,
   },
@@ -328,7 +328,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   emptyText: {
-    fontSize: 14, // TODO: one-off
+    fontSize: FONT_SIZE.bodySmall,
     fontFamily: "Inter_400Regular",
   },
 });

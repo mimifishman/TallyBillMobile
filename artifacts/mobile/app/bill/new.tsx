@@ -185,7 +185,7 @@ const styles = StyleSheet.create({
     letterSpacing: 1.2,
   },
   formGroup: { gap: 6 },
-  label: { fontSize: 11, fontFamily: "Inter_600SemiBold", letterSpacing: 0.6 }, // TODO: one-off
+  label: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_600SemiBold", letterSpacing: 0.6 }, // TODO: one-off
   input: {
     borderWidth: 1.5,
     borderRadius: RADIUS.md,

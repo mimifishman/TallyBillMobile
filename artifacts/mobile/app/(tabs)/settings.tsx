@@ -558,12 +558,12 @@ const styles = StyleSheet.create({
   },
   avatarText: { color: "#fff", fontSize: FONT_SIZE.heading, fontFamily: "Inter_700Bold" },
   profileInfo: { flex: 1 },
-  profileName: { fontSize: 18, fontFamily: "Inter_700Bold" }, // TODO: one-off
-  profileEmail: { fontSize: 14, fontFamily: "Inter_400Regular", marginTop: 2 }, // TODO: one-off
+  profileName: { fontSize: FONT_SIZE.titleLarge, fontFamily: "Inter_700Bold" },
+  profileEmail: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", marginTop: 2 }, // TODO: one-off
   signInBtn: { borderRadius: RADIUS.full, paddingHorizontal: SPACING.lg, paddingVertical: 9 },
-  signInBtnText: { color: "#fff", fontSize: 14, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  signInBtnText: { color: "#fff", fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_600SemiBold" },
   section: { gap: SPACING.sm },
-  sectionTitle: { fontSize: 11, fontFamily: "Inter_600SemiBold", letterSpacing: 1.2, paddingHorizontal: SPACING.xs }, // TODO: one-off
+  sectionTitle: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_600SemiBold", letterSpacing: 1.2, paddingHorizontal: SPACING.xs }, // TODO: one-off
   nameCard: { borderRadius: RADIUS.xl, borderWidth: 1, padding: SPACING.xl, gap: SPACING.md },
   nameCardLabel: { fontSize: FONT_SIZE.body, fontFamily: "Inter_600SemiBold" },
   nameCardSub: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_400Regular", lineHeight: 18, marginTop: -SPACING.xs },
@@ -598,9 +598,9 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   menuItemText: { flex: 1, fontSize: FONT_SIZE.body, fontFamily: "Inter_500Medium" },
-  menuItemSub: { fontSize: 12, fontFamily: "Inter_400Regular", marginTop: 1 }, // TODO: one-off
+  menuItemSub: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular", marginTop: 1 }, // TODO: one-off
   menuItemValue: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_400Regular" },
-  version: { textAlign: "center", fontSize: 12, fontFamily: "Inter_400Regular", paddingVertical: SPACING.xs }, // TODO: one-off
+  version: { textAlign: "center", fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular", paddingVertical: SPACING.xs },
   signOutBtn: {
     flexDirection: "row",
     alignItems: "center",
@@ -611,7 +611,7 @@ const styles = StyleSheet.create({
     paddingVertical: SPACING.lg,
     marginTop: SPACING.xs,
   },
-  signOutBtnText: { fontSize: 16, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  signOutBtnText: { fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_600SemiBold" },
   devBtn: {
     flexDirection: "row",
     alignItems: "center",
@@ -621,5 +621,5 @@ const styles = StyleSheet.create({
     paddingHorizontal: SPACING.lg,
     paddingVertical: 13,
   },
-  devBtnText: { fontSize: 14, fontFamily: "Inter_500Medium" }, // TODO: one-off
+  devBtnText: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_500Medium" },
 });

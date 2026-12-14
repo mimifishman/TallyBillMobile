@@ -278,7 +278,7 @@ const styles = StyleSheet.create({
   },
   primaryBtnText: {
     color: "#fff",
-    fontSize: 16, // TODO: one-off
+    fontSize: FONT_SIZE.bodyLarge,
     fontFamily: "Inter_600SemiBold",
   },
   secondaryBtn: {
@@ -291,7 +291,7 @@ const styles = StyleSheet.create({
     borderWidth: 1.5,
   },
   secondaryBtnText: {
-    fontSize: 16, // TODO: one-off
+    fontSize: FONT_SIZE.bodyLarge,
     fontFamily: "Inter_600SemiBold",
   },
   ghostBtn: {
@@ -304,7 +304,7 @@ const styles = StyleSheet.create({
     borderWidth: 1.5,
   },
   ghostBtnText: {
-    fontSize: 16, // TODO: one-off
+    fontSize: FONT_SIZE.bodyLarge,
     fontFamily: "Inter_600SemiBold",
   },
   footer: {
@@ -312,7 +312,7 @@ const styles = StyleSheet.create({
     paddingTop: SPACING.xxl,
   },
   footerLink: {
-    fontSize: 14, // TODO: one-off
+    fontSize: FONT_SIZE.bodySmall,
     fontFamily: "Inter_400Regular",
   },
   settingsBtn: {
@@ -349,12 +349,12 @@ const styles = StyleSheet.create({
     marginBottom: SPACING.xs,
   },
   modalTitle: {
-    fontSize: 20, // TODO: one-off
+    fontSize: FONT_SIZE.headingSmall,
     fontFamily: "Inter_700Bold",
     textAlign: "center",
   },
   modalSub: {
-    fontSize: 14, // TODO: one-off
+    fontSize: FONT_SIZE.bodySmall,
     fontFamily: "Inter_400Regular",
     textAlign: "center",
     lineHeight: 20,
@@ -365,7 +365,7 @@ const styles = StyleSheet.create({
     borderRadius: RADIUS.sm,
     paddingHorizontal: SPACING.lg,
     paddingVertical: 14,
-    fontSize: 16, // TODO: one-off
+    fontSize: FONT_SIZE.bodyLarge,
     fontFamily: "Inter_400Regular",
     marginTop: SPACING.xs,
   },
@@ -377,12 +377,12 @@ const styles = StyleSheet.create({
     marginTop: SPACING.xs,
   },
   modalConfirmText: {
-    fontSize: 16, // TODO: one-off
+    fontSize: FONT_SIZE.bodyLarge,
     fontFamily: "Inter_600SemiBold",
   },
   skipBtn: { paddingVertical: SPACING.sm },
   skipText: {
-    fontSize: 14, // TODO: one-off
+    fontSize: FONT_SIZE.bodySmall,
     fontFamily: "Inter_400Regular",
   },
 });

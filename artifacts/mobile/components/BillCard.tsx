@@ -122,13 +122,13 @@ const styles = StyleSheet.create({
     gap: SPACING.md,
   },
   info: { flex: 1, gap: SPACING.xs },
-  title: { fontSize: 16, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  title: { fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_700Bold" },
   meta: { flexDirection: "row", alignItems: "center", gap: 6 },
   metaText: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_500Medium" },
   metaDot: { fontSize: FONT_SIZE.caption },
   codeText: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_600SemiBold", letterSpacing: 1 },
   pillBadge: { paddingHorizontal: 10, paddingVertical: SPACING.xs, borderRadius: RADIUS.full },
-  pillBadgeText: { fontSize: 12, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  pillBadgeText: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_600SemiBold" },
   bottomRow: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
   avatarGroup: { flexDirection: "row", alignItems: "center" },
   overlapBadge: { marginLeft: -SPACING.sm },
@@ -148,7 +148,7 @@ const styles = StyleSheet.create({
     paddingVertical: SPACING.xs,
     borderRadius: RADIUS.full,
   },
-  ownerText: { fontSize: 11, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  ownerText: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_600SemiBold" },
   moreBadge: {
     marginLeft: -SPACING.sm,
     width: 28,
@@ -158,5 +158,5 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  moreText: { fontSize: 11, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  moreText: { fontSize: FONT_SIZE.micro, fontFamily: "Inter_700Bold" },
 });

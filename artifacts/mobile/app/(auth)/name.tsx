@@ -183,8 +183,8 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     marginBottom: SPACING.xs,
   },
-  title: { fontSize: 26, fontFamily: "Inter_700Bold", textAlign: "center" }, // TODO: one-off
-  subtitle: { fontSize: 14, fontFamily: "Inter_400Regular", textAlign: "center" }, // TODO: one-off
+  title: { fontSize: FONT_SIZE.display, fontFamily: "Inter_700Bold", textAlign: "center" },
+  subtitle: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", textAlign: "center" },
   form: { gap: SPACING.md },
   inputWrap: {
     flexDirection: "row",
@@ -197,5 +197,5 @@ const styles = StyleSheet.create({
   },
   input: { flex: 1, fontSize: FONT_SIZE.body, fontFamily: "Inter_400Regular" },
   primaryBtn: { borderRadius: RADIUS.sm, paddingVertical: SPACING.lg, alignItems: "center", marginTop: SPACING.sm },
-  primaryBtnText: { color: "#fff", fontSize: 16, fontFamily: "Inter_600SemiBold" }, // TODO: one-off
+  primaryBtnText: { color: "#fff", fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_600SemiBold" },
 });

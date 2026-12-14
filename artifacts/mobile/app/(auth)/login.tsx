@@ -339,7 +339,7 @@ const styles = StyleSheet.create({
   backBtn: { position: "absolute", top: SPACING.lg, left: SPACING.xl, zIndex: 10, padding: SPACING.xs },
   brandArea: { alignItems: "center", paddingTop: SPACING.xl, paddingBottom: SPACING.sm, gap: SPACING.sm },
   wordmark: { fontSize: FONT_SIZE.wordmark, fontFamily: "Inter_700Bold", color: "#fff", letterSpacing: -0.5 },
-  tagline: { fontSize: 16, fontFamily: "Inter_400Regular", color: "rgba(255,255,255,0.92)" }, // TODO: one-off
+  tagline: { fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_400Regular", color: "rgba(255,255,255,0.92)" },
   formSheet: {
     borderTopLeftRadius: RADIUS.xl,
     borderTopRightRadius: RADIUS.xl,
@@ -347,28 +347,28 @@ const styles = StyleSheet.create({
   },
   formCard: { paddingHorizontal: SPACING.xl, paddingTop: SPACING.xxxl, gap: 0 },
   formTitle: { fontSize: FONT_SIZE.heading, fontFamily: "Inter_700Bold", marginBottom: SPACING.xs },
-  formSub: { fontSize: 14, fontFamily: "Inter_400Regular", marginBottom: SPACING.xxl }, // TODO: one-off
+  formSub: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", marginBottom: SPACING.xxl },
   iconCircle: { width: 64, height: 64, borderRadius: RADIUS.xl, alignItems: "center", justifyContent: "center", alignSelf: "center", marginBottom: SPACING.lg },
   cardTitle: { fontSize: FONT_SIZE.heading, fontFamily: "Inter_700Bold", textAlign: "center", marginBottom: 6 },
-  cardSub: { fontSize: 14, fontFamily: "Inter_400Regular", textAlign: "center", marginBottom: 28 }, // TODO: one-off
+  cardSub: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", textAlign: "center", marginBottom: 28 }, // TODO: one-off
   socialSection: { gap: 10 },
   socialBtn: { flexDirection: "row", alignItems: "center", justifyContent: "center", borderWidth: 1, borderRadius: RADIUS.full, paddingVertical: 15, gap: 10 },
-  googleG: { fontSize: 18, fontFamily: "Inter_700Bold", color: "#4285F4" }, // TODO: one-off
+  googleG: { fontSize: FONT_SIZE.titleLarge, fontFamily: "Inter_700Bold", color: "#4285F4" },
   socialBtnText: { fontSize: FONT_SIZE.body, fontFamily: "Inter_600SemiBold" },
   divider: { flexDirection: "row", alignItems: "center", gap: SPACING.sm, marginVertical: SPACING.xl },
   dividerLine: { flex: 1, height: 1 },
-  dividerText: { fontSize: 12, fontFamily: "Inter_400Regular" }, // TODO: one-off
+  dividerText: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular" },
   formContent: { gap: SPACING.md },
   inputWrap: { flexDirection: "row", alignItems: "center", borderWidth: 1.5, borderRadius: RADIUS.md, paddingHorizontal: 14, paddingVertical: 14, gap: 10 },
   input: { flex: 1, fontSize: FONT_SIZE.body, fontFamily: "Inter_400Regular" },
   primaryBtn: { borderRadius: RADIUS.full, paddingVertical: 17, alignItems: "center", marginTop: SPACING.xs },
-  primaryBtnText: { color: "#fff", fontSize: 16, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  primaryBtnText: { color: "#fff", fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_700Bold" },
   forgotBtn: { alignSelf: "flex-end", paddingVertical: 2 },
   forgotText: { fontSize: FONT_SIZE.caption, fontFamily: "Inter_600SemiBold" },
   linkBtn: { alignItems: "center", paddingVertical: SPACING.sm },
-  linkText: { fontSize: 14, fontFamily: "Inter_400Regular" }, // TODO: one-off
+  linkText: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular" },
   ghostBtn: { flexDirection: "row", alignItems: "center", justifyContent: "center", borderWidth: 1.5, borderRadius: RADIUS.full, paddingVertical: 15, gap: SPACING.sm },
   ghostBtnText: { fontSize: FONT_SIZE.body, fontFamily: "Inter_500Medium" },
-  guestNote: { textAlign: "center", fontSize: 12, fontFamily: "Inter_400Regular", marginTop: SPACING.md, paddingHorizontal: SPACING.xl, lineHeight: 18 }, // TODO: one-off
-  errorText: { fontSize: 12, fontFamily: "Inter_400Regular", marginTop: -SPACING.xs }, // TODO: one-off
+  guestNote: { textAlign: "center", fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular", marginTop: SPACING.md, paddingHorizontal: SPACING.xl, lineHeight: 18 }, // TODO: one-off
+  errorText: { fontSize: FONT_SIZE.footnote, fontFamily: "Inter_400Regular", marginTop: -SPACING.xs },
 });

@@ -152,22 +152,22 @@ const styles = StyleSheet.create({
   backBtnGradient: { position: "absolute", top: SPACING.lg, left: SPACING.xl, zIndex: 10, padding: SPACING.xs },
   brandArea: { alignItems: "center", paddingTop: SPACING.xl, paddingBottom: SPACING.sm, gap: SPACING.sm },
   wordmark: { fontSize: FONT_SIZE.wordmark, fontFamily: "Inter_700Bold", color: "#fff", letterSpacing: -0.5 },
-  tagline: { fontSize: 16, fontFamily: "Inter_400Regular", color: "rgba(255,255,255,0.92)" }, // TODO: one-off
+  tagline: { fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_400Regular", color: "rgba(255,255,255,0.92)" },
   formSheet: { borderTopLeftRadius: RADIUS.xl, borderTopRightRadius: RADIUS.xl, marginTop: -RADIUS.xl },
   formCard: { paddingHorizontal: SPACING.xl, paddingTop: SPACING.xxxl, gap: SPACING.xxl },
   iconCircle: { width: 64, height: 64, borderRadius: RADIUS.xl, alignItems: "center", justifyContent: "center", alignSelf: "center" },
   formTitle: { fontSize: FONT_SIZE.heading, fontFamily: "Inter_700Bold", textAlign: "center" },
-  formSub: { fontSize: 14, fontFamily: "Inter_400Regular", textAlign: "center", lineHeight: 21, marginTop: -SPACING.md }, // TODO: one-off
+  formSub: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", textAlign: "center", lineHeight: 21, marginTop: -SPACING.md }, // TODO: one-off
   formContent: { gap: SPACING.md },
   oauthCard: { borderRadius: RADIUS.xl, borderWidth: 1, padding: SPACING.xxl, alignItems: "center", gap: SPACING.md },
-  oauthTitle: { fontSize: 18, fontFamily: "Inter_700Bold" }, // TODO: one-off
-  oauthSub: { fontSize: 14, fontFamily: "Inter_400Regular", textAlign: "center", lineHeight: 21 }, // TODO: one-off
+  oauthTitle: { fontSize: FONT_SIZE.titleLarge, fontFamily: "Inter_700Bold" },
+  oauthSub: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular", textAlign: "center", lineHeight: 21 }, // TODO: one-off
   inputWrap: { flexDirection: "row", alignItems: "center", borderWidth: 1.5, borderRadius: RADIUS.md, paddingHorizontal: 14, paddingVertical: 14, gap: 10 },
   input: { flex: 1, fontSize: FONT_SIZE.body, fontFamily: "Inter_400Regular" },
   errorBox: { flexDirection: "row", alignItems: "center", gap: SPACING.sm, borderRadius: RADIUS.sm, borderWidth: 1, padding: SPACING.md },
   errorText: { flex: 1, fontSize: FONT_SIZE.caption, fontFamily: "Inter_400Regular" },
   primaryBtn: { borderRadius: RADIUS.full, paddingVertical: 17, alignItems: "center", width: "100%" },
-  primaryBtnText: { color: "#fff", fontSize: 16, fontFamily: "Inter_700Bold" }, // TODO: one-off
+  primaryBtnText: { color: "#fff", fontSize: FONT_SIZE.bodyLarge, fontFamily: "Inter_700Bold" },
   linkBtn: { alignItems: "center", paddingVertical: SPACING.xs },
-  linkText: { fontSize: 14, fontFamily: "Inter_400Regular" }, // TODO: one-off
+  linkText: { fontSize: FONT_SIZE.bodySmall, fontFamily: "Inter_400Regular" },
 });
