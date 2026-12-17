@@ -41,7 +41,7 @@ It started as a mobile remake of the TallyBill Django web app (https://github.co
 - **Fallback**: gpt-4o (`OCR_FALLBACK_MODEL`) reads when Gemini fails.
 - **Second opinion**: gpt-5.4 (`OCR_SECOND_MODEL`, `OCR_SECOND_EFFORT`) is asked only when the items do not add up to the receipt's printed total, and kept only if its answer does.
 - **Item names**: read again from full-resolution strips by several readers (`OCR_NAMES`, default `gemini-3.5-flash:none,claude-sonnet-5`) and voted line by line; a spelling pass (`OCR_SPELLING`, default `claude-opus-5`) fixes Hebrew names. Names never change amounts.
-- **Translation**: `POST /api/ocr/translate`, gpt-4o (`OCR_TRANSLATE_MODEL`).
+- **Translation**: `POST /api/ocr/translate`, models tried in order (`OCR_TRANSLATE_MODEL`, default `gemini-3.5-flash:none,gpt-5.4:low`). gpt-4o is no longer served by Replit's OpenAI integration (400 "not supported", 2026-12-17). Failures are logged as `translate: model(s) failed`.
 - **Limits**: `ocrGuard` meters both routes without requiring sign-in: guests per phone (`X-Guest-Owner-Id`), signed-in users per account, plus a daily ceiling for everyone. Limits are env-tunable (`OCR_GUEST_PER_DAY`, `OCR_DAILY_CEILING`, …; see `lib/usage-limits.ts`).
 - **Time budget**: `OCR_BUDGET_MS` (default 17 s) for the server's share of a scan.
 - **Eval and checks**: receipt fixtures are in `artifacts/api-server/fixtures`; `pnpm --filter @workspace/api-server run eval:ocr` scores a model or prompt change, and the `check:*` scripts cover the scan and access logic.

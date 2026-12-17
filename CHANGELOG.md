@@ -29,6 +29,10 @@ over-the-air update or ship in the next build.
   originals underneath. (#141)
 - **Android:** the item list in the Discount sheet scrolls, so every item can be
   ticked, not only the first few. iPhone was not affected. (#143)
+- **Translate works again.** Every tap of Translate failed from about
+  2026-12-17, because Replit stopped serving gpt-4o, the only model translation
+  used. Translation now uses Gemini first and gpt-5.4 if Gemini fails.
+  **(server)**
 - tallybill.app shows a **Google Play** badge beside the App Store one, and the
   page says the app is free for iPhone and Android. On a shared bill, "Open in
   App" and "Get TallyBill" go to Google Play on Android (opening the app if it
