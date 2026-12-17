@@ -286,7 +286,7 @@ const WHOLE_GRACE_MS = 6_000;
 const STRAGGLER_GRACE_MS = 3_000;
 
 /**
- * The longest the Gemini money read may take before gpt-4o reads instead. Its
+ * The longest the Gemini money read may take before the fallback reads instead. Its
  * slowest 5% took 6-10 s on the fixtures; a call Replit's Gemini never answers
  * otherwise holds the whole scan.
  */
@@ -475,7 +475,8 @@ export async function scanReceipt(
    * On 2026-09-29 a scan on dev failed outright — HTTP 500 to the app — on one
    * Gemini 429: the main read had no second chance. The OpenAI client retries
    * a 429 by itself; the Gemini call does not. So on any failure of the main
-   * model the fallback (gpt-4o) reads the same picture, and the scan says so.
+   * model the fallback (gpt-5.4; gpt-4o until 2026-12-17) reads the same picture,
+   * and the scan says so.
    */
   const readMoney = async (url: string, opts: CallOptions, note: string): Promise<string> => {
     try {
