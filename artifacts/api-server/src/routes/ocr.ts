@@ -1,6 +1,6 @@
 import { Router } from "express";
 import OpenAI from "openai";
-import { chatCompletion } from "../lib/model-call.js";
+import { parseTranslators, translateItems } from "../lib/receipt-translate.js";
 import { parseNamesReaders, scanReceipt, type ScanConfig } from "../lib/receipt-scan.js";
 
 /**
@@ -47,7 +47,12 @@ import { parseNamesReaders, scanReceipt, type ScanConfig } from "../lib/receipt-
  * "gpt-4o" still works here as a setting, to roll back.
  */
 const OCR_MODEL = process.env["OCR_MODEL"] ?? "gemini-3.5-flash:none";
-const OCR_TRANSLATE_MODEL = process.env["OCR_TRANSLATE_MODEL"] ?? "gpt-4o";
+/**
+ * Translators, tried in order until one answers. gpt-4o was the only one until
+ * 2026-12-17, when Replit's OpenAI integration stopped serving it and every
+ * translation failed. See receipt-translate.ts.
+ */
+const TRANSLATORS = parseTranslators(process.env["OCR_TRANSLATE_MODEL"]);
 
 /**
  * A second model, asked ONLY when the receipt says the first got it wrong.
@@ -191,56 +196,18 @@ router.post("/translate", async (req, res) => {
     return;
   }
 
-  try {
-    const openai = getOpenAIClient();
-    const numberedList = descriptions.map((d: string, i: number) => `${i + 1}. ${d}`).join("\n");
-    const completion = await chatCompletion(openai, {
-      model: OCR_TRANSLATE_MODEL,
-      temperature: 0,
-      max_completion_tokens: 1024,
-      response_format: { type: "json_object" },
-      messages: [
-        {
-          role: "system",
-          content: `You are a translator specializing in restaurant menu and receipt items. Translate each item description into ${targetLanguage}. Preserve the meaning and keep translations concise (similar length to original). Translate the words that are written, never a different dish you think was meant: if a word is not one you know, or is a dish or brand name, transliterate it into ${targetLanguage}'s alphabet instead of guessing a meaning. Return ONLY valid JSON with this exact structure: {"translations": ["translated item 1", "translated item 2", ...]}. The output array must have exactly the same number of items as the input, in the same order.`,
-        },
-        {
-          role: "user",
-          content: `Translate these receipt items into ${targetLanguage}:\n${numberedList}`,
-        },
-      ],
-    });
-
-    const rawContent = completion.choices[0]?.message?.content ?? "";
-    if (!rawContent) {
-      res.status(500).json({ error: "AI model returned an empty response." });
-      return;
-    }
-
-    let parsed: { translations?: string[] };
-    try {
-      const jsonMatch = rawContent.match(/\{[\s\S]*\}/);
-      if (!jsonMatch) {
-        res.status(500).json({ error: "Could not parse translations: no JSON found." });
-        return;
-      }
-      parsed = JSON.parse(jsonMatch[0]) as { translations?: string[] };
-    } catch {
-      res.status(500).json({ error: "Could not parse translations: invalid JSON." });
-      return;
-    }
-
-    const translations = parsed.translations;
-    if (!Array.isArray(translations) || translations.length !== descriptions.length) {
-      res.status(500).json({ error: "Translation result count does not match input count." });
-      return;
-    }
-
-    res.json({ translations });
-  } catch (err) {
-    const message = err instanceof Error ? err.message : "Unknown error";
-    res.status(500).json({ error: `Translation request failed: ${message}` });
+  const outcome = await translateItems(getOpenAIClient, TRANSLATORS, descriptions.map(String), targetLanguage);
+  if (outcome.failures.length > 0) {
+    // Logged even when a later model succeeded: a model that stopped answering
+    // should show up in the logs before the last one goes too.
+    req.log?.warn({ failures: outcome.failures, used: outcome.model }, "translate: model(s) failed");
   }
+  if (!outcome.translations) {
+    res.status(502).json({ error: "Translation isn't available right now. Original names kept." });
+    return;
+  }
+  res.setHeader("X-OCR-Translate-Model", outcome.model ?? "");
+  res.json({ translations: outcome.translations });
 });
 
 router.post("/", async (req, res) => {
