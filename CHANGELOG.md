@@ -32,7 +32,10 @@ over-the-air update or ship in the next build.
 - **Translate works again.** Every tap of Translate failed from about
   2026-12-17, because Replit stopped serving gpt-4o, the only model translation
   used. Translation now uses Gemini first and gpt-5.4 if Gemini fails.
-  **(server)**
+  **(server)** (#147)
+- **Scans keep working when Gemini fails.** The backup reader was gpt-4o, which
+  Replit stopped serving on 2026-12-17, so a scan failed outright whenever
+  Gemini failed. The backup reader is now gpt-5.4. **(server)** (#148)
 - tallybill.app shows a **Google Play** badge beside the App Store one, and the
   page says the app is free for iPhone and Android. On a shared bill, "Open in
   App" and "Get TallyBill" go to Google Play on Android (opening the app if it
@@ -103,7 +106,8 @@ these fixes needed a new version.
 ### Receipt scanning: all **(server)**
 
 - **Gemini 3.5 Flash reads the receipt's money** (items, totals, tax, tip),
-  replacing gpt-4o. gpt-4o stays as the fallback when Gemini fails or is slow,
+  replacing gpt-4o. gpt-4o stays as the fallback when Gemini fails or is slow
+  (gpt-5.4 since 2026-12-17, see #148),
   and a slow Gemini read is first retried on the second Gemini route (own key
   and Replit's integration). (#115, #116, #119, #121)
 - **Item names, Hebrew most of all, are read by several models at once** from
