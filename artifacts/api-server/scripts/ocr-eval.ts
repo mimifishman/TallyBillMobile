@@ -351,7 +351,7 @@ async function scanLocally(file: string, model: string | null): Promise<ScanResu
   const { bill, notes } = await scanReceipt(openaiClient(), await asTheAppSends(readFileSync(join(RECEIPTS, file))), {
     // Keep in step with the route's defaults, or --local scores a different reader.
     model: model ?? env("OCR_MODEL", "gemini-3.5-flash:none"),
-    fallbackModel: env("OCR_FALLBACK_MODEL", "gpt-4o"),
+    fallbackModel: ["", "off"].includes(env("OCR_FALLBACK_MODEL", "gpt-5.4")) ? null : env("OCR_FALLBACK_MODEL", "gpt-5.4"),
     secondModel: second === "" || second === "off" ? null : second,
     secondEffort: env("OCR_SECOND_EFFORT", "low") as Effort,
     names: parseNamesReaders(env("OCR_NAMES", "gemini-3.5-flash:none,claude-sonnet-5")),

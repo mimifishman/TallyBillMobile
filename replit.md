@@ -38,7 +38,7 @@ It started as a mobile remake of the TallyBill Django web app (https://github.co
 
 - **Money reader**: Gemini 3.5 Flash (`OCR_MODEL`, default `gemini-3.5-flash:none`) reads items, prices, discounts, tax, tip, currency and the printed total. The photo is turned upright and the shop header is cropped off (`OCR_HEADER_CROP`); a whole-photo reading runs at the same time and wins when it agrees with the receipt and finds more.
 - **Gemini routes**: the own Google key (`GEMINI_API_KEY`) is preferred, Replit's Gemini integration is the second route (`OCR_GEMINI_SOURCE=replit` swaps them). A slow read is raced on the other route before falling back.
-- **Fallback**: gpt-4o (`OCR_FALLBACK_MODEL`) reads when Gemini fails.
+- **Fallback**: gpt-5.4 (`OCR_FALLBACK_MODEL`, `off` to disable) reads when Gemini fails. It was gpt-4o until Replit stopped serving it (2026-12-17).
 - **Second opinion**: gpt-5.4 (`OCR_SECOND_MODEL`, `OCR_SECOND_EFFORT`) is asked only when the items do not add up to the receipt's printed total, and kept only if its answer does.
 - **Item names**: read again from full-resolution strips by several readers (`OCR_NAMES`, default `gemini-3.5-flash:none,claude-sonnet-5`) and voted line by line; a spelling pass (`OCR_SPELLING`, default `claude-opus-5`) fixes Hebrew names. Names never change amounts.
 - **Translation**: `POST /api/ocr/translate`, models tried in order (`OCR_TRANSLATE_MODEL`, default `gemini-3.5-flash:none,gpt-5.4:low`). gpt-4o is no longer served by Replit's OpenAI integration (400 "not supported", 2026-12-17). Failures are logged as `translate: model(s) failed`.

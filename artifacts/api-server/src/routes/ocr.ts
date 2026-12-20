@@ -156,10 +156,27 @@ const OCR_SPELLING = (process.env["OCR_SPELLING"] ?? "claude-opus-5").trim();
 /** How long from the start of a scan any names reading may run. */
 const OCR_NAMES_BUDGET_MS = budgetFromEnv(process.env["OCR_NAMES_BUDGET_MS"], 14_000);
 
+/**
+ * The money reader when Gemini fails (a 429 failed a whole scan, 2026-09-29).
+ *
+ * 2026-12-17: it was gpt-4o, which Replit's OpenAI integration no longer
+ * serves (400 "Model 'gpt-4o' is not supported"), so every Gemini failure
+ * failed the whole scan. Now gpt-5.4, on the other provider, so one outage
+ * cannot take both. gpt-5.4 once invented a printed total as the MAIN reader
+ * (docs/publish-2026-09-24.md); measured again before this change, as a plain
+ * money read on all 20 fixtures: see the PR. "off" or empty turns it off.
+ */
+const OCR_FALLBACK_MODEL = offOrModel(process.env["OCR_FALLBACK_MODEL"], "gpt-5.4");
+
+/** A model setting: unset is the default; "" or "off" is none. */
+function offOrModel(value: string | undefined, fallback: string): string | null {
+  const v = (value ?? fallback).trim();
+  return v === "" || v === "off" ? null : v;
+}
+
 const SCAN_CONFIG: ScanConfig = {
   model: OCR_MODEL,
-  // gpt-4o reads when Gemini fails (a 429 failed a whole scan, 2026-09-29).
-  fallbackModel: (process.env["OCR_FALLBACK_MODEL"] ?? "gpt-4o").trim() || null,
+  fallbackModel: OCR_FALLBACK_MODEL,
   secondModel: SECOND_OPINION_ON ? OCR_SECOND_MODEL : null,
   secondEffort: OCR_SECOND_EFFORT,
   names: parseNamesReaders(OCR_NAMES),
