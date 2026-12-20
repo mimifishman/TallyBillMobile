@@ -8,3 +8,5 @@
 - [pnpm shared-context deps](pnpm-shared-context-deps.md) — deps whose React context must match expo-router's copy (e.g. bottom-tabs) must be pinned to its exact resolved version or useContext silently reads undefined.
 - [Expo tsconfig paths](expo-tsconfig-paths.md) — Metro applies tsconfig `paths` at runtime; type-only aliases (react → @types/react) must target the .d.ts FILE or the bundle 500s. tsc passing ≠ bundle builds.
 - [Static Vite build environment](static-vite-build-env.md) — static builds should not require runtime PORT or BASE_PATH when the artifact is mounted at `/`; keep dev-server validation strict.
+- [gpt-4o retired](gpt4o-retired.md) — Replit stopped serving gpt-4o 2026-12-17; translate and scan fallback moved to gpt-5.4 (#147, #148); never default to gpt-4o again.
+- [Keep md files updated](keep-docs-updated.md) — every behaviour PR updates CHANGELOG.md, replit.md and these notes in the same PR.
